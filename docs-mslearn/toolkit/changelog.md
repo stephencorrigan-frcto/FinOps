@@ -35,6 +35,8 @@ The following section lists features and enhancements that are currently in deve
 
 ### Documentation improvements
 
+- **Updated** FinOps framework documentation to prepare for Azure TCO calculator retirement scheduled for August 31, 2025. Azure Migrate cost estimation functionality remains available.
+
 
 ### [Power BI reports](power-bi/reports.md) v13
 
